@@ -17,7 +17,7 @@ This section documents the infrastructure deployment of my SOC Home Lab using Wa
 
 - Wazuh Server deployment.
 - Windows Agent installation and enrollment.
-- Kali Linux Agent installation and enrollment.
+- ubuntu desktop Agent installation and enrollment.
 - Agent connectivity verification.
 
 ## Evidence
