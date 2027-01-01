@@ -37,9 +37,31 @@ The Wazuh platform consists of three main components:
 
 These components work together to collect, analyze, store, and visualize security events.
 
-## 5. Deployment Process
 
-Document the installation and configuration steps performed during deployment.
+## 5. Installation Process
+
+Wazuh was deployed using the official Wazuh Installation Assistant with the All-in-One deployment method.
+
+The installation was performed on an Ubuntu Server virtual machine.
+
+### Step 1: Download the Installation Assistant
+
+```bash
+curl -sO https://packages.wazuh.com/4.14/wazuh-install.sh
+```
+
+### Step 2: Run the Installation Assistant
+
+```bash
+sudo bash ./wazuh-install.sh -a
+```
+
+The `-a` option performs an All-in-One installation, deploying and configuring the following components on a single server:
+
+- Wazuh Manager
+- Wazuh Indexer
+- Wazuh Dashboard
+
 
 ## 6. Service Verification
 
