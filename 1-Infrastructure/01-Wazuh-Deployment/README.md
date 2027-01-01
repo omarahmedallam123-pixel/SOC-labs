@@ -67,18 +67,14 @@ The `-a` option performs an All-in-One installation, deploying and configuring t
 
 Document the commands and results used to verify that Wazuh services are running correctly.
 
-## 7. Network Configuration
 
-Document the relevant network configuration and communication requirements.
-
-## 8. Troubleshooting
+## 7. Troubleshooting
 
 Document deployment issues, their causes, and the solutions applied.
 
-## 9. Evidence
+## 8. Evidence
 
 Screenshots and technical evidence are stored in the `screenshots` directory.
 
-## 10. Conclusion
 
 The Wazuh SIEM platform was deployed as the central security monitoring environment for this home lab.
