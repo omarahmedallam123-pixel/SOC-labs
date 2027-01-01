@@ -76,5 +76,3 @@ Document deployment issues, their causes, and the solutions applied.
 
 Screenshots and technical evidence are stored in the `screenshots` directory.
 
-
-The Wazuh SIEM platform was deployed as the central security monitoring environment for this home lab.
