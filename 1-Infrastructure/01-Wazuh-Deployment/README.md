@@ -74,5 +74,11 @@ Document deployment issues, their causes, and the solutions applied.
 
 ## 8. Evidence
 
-Screenshots and technical evidence are stored in the `screenshots` directory.
+The following screenshots provide visual evidence of the successful Wazuh deployment and configuration.
+
+- Wazuh services status.
+- Wazuh services startup.
+- Installed Wazuh component versions.
+
+Screenshots are available in the `Deploymentation` directory.
 
