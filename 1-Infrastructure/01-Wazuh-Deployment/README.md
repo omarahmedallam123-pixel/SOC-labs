@@ -65,12 +65,26 @@ The `-a` option performs an All-in-One installation, deploying and configuring t
 
 ## 6. Service Verification
 
-Document the commands and results used to verify that Wazuh services are running correctly.
+All three Wazuh components (Manager, Indexer, and Dashboard) were successfully started and verified to be running.
 
 
 ## 7. Troubleshooting
 
-Document deployment issues, their causes, and the solutions applied.
+### Disk Space Issue During Installation
+
+**Problem:**
+
+The installation process encountered a disk space issue while extracting the Wazuh Dashboard package.
+
+**Cause:**
+
+Insufficient available disk space on the Ubuntu Server virtual machine.
+
+**Resolution:**
+
+The virtual machine disk space was increased, and the installation process was completed successfully.
+
+
 
 ## 8. Evidence
 
@@ -81,4 +95,13 @@ The following screenshots provide visual evidence of the successful Wazuh deploy
 - Installed Wazuh component versions.
 
 Screenshots are available in the `Deploymentation` directory.
+## 9. Result
+
+The Wazuh SIEM platform was successfully deployed using the All-in-One installation method.
+
+All three core components (Wazuh Manager, Wazuh Indexer, and Wazuh Dashboard) were successfully started and verified.
+
+The Wazuh Dashboard was accessed successfully through a web browser, confirming that the platform was operational.
+
+The environment is now ready for the next stage: endpoint integration and security event monitoring.
 
