@@ -11,7 +11,8 @@ This section documents the infrastructure deployment of my SOC Home Lab using Wa
 | Server OS | Ubuntu Server |
 | Virtualization | VMware Workstation |
 | Endpoint 1 | Windows |
-| Endpoint 2 | Kali Linux |
+| Endpoint 2 | ubuntu server |
+| Endpoint 3 | ubuntu desktop |
 
 ## Implementation
 
@@ -27,4 +28,4 @@ Screenshots and configuration details will be added here.
 ## Status
 
 Infrastructure documentation in progress.
-##vvvvvvddddddddk
+
